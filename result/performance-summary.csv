@@ -1,0 +1,5 @@
+Scenario,Virtual Users,Samples,Average(ms),P95(ms),P99(ms),Error Rate(%),Throughput(req/s)
+Load Test,5,50,67,155,213,0,11.09
+Load Test,10,100,61,,,0,20.2
+Load Test,20,200,72,,,0,36.5
+Load Test,30,300,66.34,157,167.99,0,57.01

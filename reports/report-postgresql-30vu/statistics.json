@@ -1,0 +1,34 @@
+{
+  "Total" : {
+    "transaction" : "Total",
+    "sampleCount" : 300,
+    "errorCount" : 0,
+    "errorPct" : 0.0,
+    "meanResTime" : 66.33999999999999,
+    "medianResTime" : 55.0,
+    "minResTime" : 35.0,
+    "maxResTime" : 170.0,
+    "pct1ResTime" : 150.0,
+    "pct2ResTime" : 157.0,
+    "pct3ResTime" : 167.99,
+    "throughput" : 57.01254275940707,
+    "receivedKBytesPerSec" : 10.24444127708096,
+    "sentKBytesPerSec" : 7.2935967787913345
+  },
+  "Get Stock BBCA" : {
+    "transaction" : "Get Stock BBCA",
+    "sampleCount" : 300,
+    "errorCount" : 0,
+    "errorPct" : 0.0,
+    "meanResTime" : 66.33999999999999,
+    "medianResTime" : 55.0,
+    "minResTime" : 35.0,
+    "maxResTime" : 170.0,
+    "pct1ResTime" : 150.0,
+    "pct2ResTime" : 157.0,
+    "pct3ResTime" : 167.99,
+    "throughput" : 57.01254275940707,
+    "receivedKBytesPerSec" : 10.24444127708096,
+    "sentKBytesPerSec" : 7.2935967787913345
+  }
+}
